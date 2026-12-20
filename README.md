@@ -17,7 +17,7 @@ The four creatures up there are from my game. The other 114 elements have one to
 
 You survive a crash, and the creatures that follow you out of the wreckage become your squad. Defend the reactor with them, or take one or two out to scavenge. It's built in Godot, still in development, and free to play in your browser.
 
-**[Play Chemicality](https://vanillak.games/chemicality/)** &nbsp;·&nbsp; [Read the source](https://github.com/KallinAI/towers)
+**[Play Chemicality](https://vanillak.games/chemicality/)** &nbsp;·&nbsp; [Read the source](https://github.com/KallinAI/chemicality)
 
 <a href="https://vanillak.games/chemicality/">
   <picture>
