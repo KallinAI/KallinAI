@@ -1,9 +1,11 @@
+<p>
 <a href="https://vanillak.games/chemicality/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="banner-still.webp">
     <img src="banner.webp" width="100%" alt="Kallin Carolus Khan, software engineer in Chicago. Nine periodic table tiles spell K Al Li N and C Ar O Lu S, each with a creature that evolves through its forms.">
   </picture>
 </a>
+</p>
 
 I'm a software engineer in Chicago and a founding engineer at [Synopsis](https://getsynopsis.ai). I've also published some [machine learning research](https://scholar.google.com/citations?user=MqYtdkYAAAAJ&hl=en).
 
