@@ -1,22 +1,21 @@
 <!doctype html><meta charset="utf-8"><style>
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700");
 *{box-sizing:border-box;margin:0}
-body{width:1600px;height:592px;overflow:hidden;font-family:"Open Sans";color:#eef0e2;background:#07131c}
-.bg{position:absolute;inset:0;background:radial-gradient(ellipse 420px 210px at 1370px 470px,rgba(5,15,23,.82),rgba(5,15,23,.6) 55%,rgba(5,15,23,0)),linear-gradient(90deg,rgba(5,15,23,.55),rgba(5,15,23,.35) 60%,rgba(5,15,23,0) 78%),linear-gradient(180deg,rgba(5,15,23,0) 45%,rgba(5,15,23,.86)),url(background.jpg) 0 0/1600px auto}
-.t{position:absolute;width:196px;height:236px;border-radius:8px;background:radial-gradient(circle at 50% 46%,color-mix(in srgb,var(--c) 26%,transparent),transparent 62%),rgba(12,25,34,.9);border:2px solid color-mix(in srgb,var(--c) 62%,#0b1822);}
-.t b{position:absolute;left:12px;top:2px;font-size:44px;font-weight:700;line-height:56px;color:var(--c);letter-spacing:-.01em}
-.t i{position:absolute;right:13px;top:9px;font-style:normal;font-weight:600;font-size:23px;line-height:32px;color:#dfe5dc}
-.t span{position:absolute;left:0;right:0;bottom:9px;text-align:center;font-weight:600;font-size:21px;line-height:26px;color:#dfe5dc}
-.name{position:absolute;left:1136px;top:338px;font-weight:600;font-size:62px;line-height:66px;letter-spacing:-.015em}
-.strip{position:absolute;left:1139px;top:488px;display:flex;gap:9px}.strip u{width:41px;height:7px;background:var(--c)}
-.sub{position:absolute;left:1138px;top:507px;font-size:27px;line-height:38px;font-weight:600;color:#d8c08c}
+body{width:1600px;height:404px;overflow:hidden;font-family:"Open Sans";color:#eef0e2;background:#07131c}
+.bg{position:absolute;inset:0;background:radial-gradient(ellipse 440px 210px at 1370px 300px,rgba(5,15,23,.82),rgba(5,15,23,.6) 55%,rgba(5,15,23,0)),linear-gradient(90deg,rgba(5,15,23,.55),rgba(5,15,23,.35) 60%,rgba(5,15,23,0) 78%),linear-gradient(180deg,rgba(5,15,23,0) 45%,rgba(5,15,23,.86)),url(background.jpg) 0 0/1600px auto}
+.t{position:absolute;width:244px;height:304px;border-radius:8px;background:radial-gradient(circle at 50% 46%,color-mix(in srgb,var(--c) 26%,transparent),transparent 62%),rgba(12,25,34,.9);border:2px solid color-mix(in srgb,var(--c) 62%,#0b1822);}
+.t b{position:absolute;left:12px;top:4px;font-size:56px;font-weight:700;line-height:68px;color:var(--c);letter-spacing:-.01em}
+.t i{position:absolute;right:15px;top:12px;font-style:normal;font-weight:600;font-size:28px;line-height:38px;color:#dfe5dc}
+.t span{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-weight:600;font-size:26px;line-height:32px;color:#dfe5dc}
+.name{position:absolute;left:1132px;top:166px;font-weight:600;font-size:62px;line-height:66px;letter-spacing:-.015em}
+.strip{position:absolute;left:1135px;top:316px;display:flex;gap:9px}.strip u{width:41px;height:7px;background:var(--c)}
+.sub{position:absolute;left:1134px;top:334px;font-size:27px;line-height:38px;font-weight:600;color:#d8c08c}
 </style><div class="bg"></div><div id="g"></div>
 <div class="name">Kallin<br>Carolus Khan</div>
 <div class="strip"></div><div class="sub">Software engineer, Chicago</div>
 <script>
 const C={alkali:"#f5a623",alkaline:"#e9e4c8",transition:"#4fb8ff",metalloid:"#a98bff",carbon:"#b8c2cc",halogen:"#8fdc5a",noble:"#ff5fa2",radioactive:"#f2e94e"};
-const T=[["K",19,"Potassium","alkali",0,0],["Al",13,"Aluminium","transition",1,0],["Li",3,"Lithium","alkali",2,0],["N",7,"Nitrogen","carbon",3,0],
-["C",6,"Carbon","carbon",0,1],["Ar",18,"Argon","noble",1,1],["O",8,"Oxygen","carbon",2,1],["Lu",71,"Lutetium","metalloid",3,1],["S",16,"Sulfur","carbon",4,1]];
-g.innerHTML=T.map(([s,n,e,c,x,y])=>`<div class="t" style="--c:${C[c]};left:${48+x*210}px;top:${53+y*250}px"><b>${s}</b><i>${n}</i><span>${e}</span></div>`).join("");
+const T=[["K",19,"Potassium","alkali",0,0],["Al",13,"Aluminium","transition",1,0],["Li",3,"Lithium","alkali",2,0],["N",7,"Nitrogen","carbon",3,0]];
+g.innerHTML=T.map(([s,n,e,c,x,y])=>`<div class="t" style="--c:${C[c]};left:${48+x*258}px;top:50px"><b>${s}</b><i>${n}</i><span>${e}</span></div>`).join("");
 document.querySelector(".strip").innerHTML=Object.values(C).map(c=>`<u style="--c:${c}"></u>`).join("");
 </script>

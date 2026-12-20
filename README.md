@@ -2,7 +2,7 @@
 <a href="https://vanillak.games/chemicality/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="banner-still.webp">
-    <img src="banner.webp" width="100%" alt="Kallin Carolus Khan, software engineer in Chicago. Nine periodic table tiles spell K Al Li N and C Ar O Lu S, each with a creature that evolves through its forms.">
+    <img src="banner.webp" width="100%" alt="Kallin Carolus Khan, software engineer in Chicago. Four periodic table tiles, K Al Li N, spell Kallin, each with a creature that evolves through its forms.">
   </picture>
 </a>
 </p>
@@ -13,7 +13,7 @@ Outside of work I run more than most people consider reasonable, and I'm making 
 
 ### Chemicality
 
-The nine creatures up there are from my game. The other 109 elements have one too.
+The four creatures up there are from my game. The other 114 elements have one too.
 
 You survive a crash, and the creatures that follow you out of the wreckage become your squad. Defend the reactor with them, or take one or two out to scavenge. It's built in Godot, still in development, and free to play in your browser.
 
