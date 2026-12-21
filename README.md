@@ -22,8 +22,7 @@ You survive a crash, and the creatures that follow you out of the wreckage becom
 <a href="https://vanillak.games/chemicality/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="chemicality-still.webp">
-    <source type="image/avif" srcset="chemicality.avif">
-    <img src="chemicality-still.webp" width="100%" alt="Gameplay from five regions of Chemicality: a survivor in a helmet explores alien landscapes while creature companions fight beside them">
+    <img src="chemicality.webp" width="100%" alt="Gameplay from five regions of Chemicality: a survivor in a helmet explores alien landscapes while creature companions fight beside them">
   </picture>
 </a>
 
