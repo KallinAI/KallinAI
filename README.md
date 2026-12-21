@@ -41,6 +41,14 @@ In Chain Reaction, the creatures are your towers. Have Cinderkit (lithium) and M
   </picture>
 </a>
 
+### Log My Life
+
+A personal life log that I host on a computer at home. During the day I add quick notes from my phone: a line of text, a photo, a voice note. The goal is to always be able to answer questions like when I last saw someone, or what I ordered at a restaurant and how it compares with everywhere else I've eaten.
+
+It's early. Quick capture works today, with a home screen widget, notes that wait on the phone when there's no connection, and voice notes turned into text on my own graphics card. Next is an evening review that turns the day's notes into records of people, places, meals, books and films.
+
+**[Read the source](https://github.com/KallinAI/log-my-life)** &nbsp;·&nbsp; [Read the plan](https://github.com/KallinAI/log-my-life/blob/main/PLAN.md)
+
 ### Research
 
 - [Feature bagging and extreme learning machines](https://doi.org/10.1109/IJCNN48605.2020.9207673): machine learning on devices with very little memory. IJCNN 2020.
